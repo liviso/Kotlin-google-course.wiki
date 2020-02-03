@@ -156,4 +156,16 @@ fun test(){
     println(l)
 }
 ```
- 
+
+Si se quiere obtener un null pointer exception se utiliza el operador !!
+``` kotlin
+fun test(){
+    var b: String ?= "abc" //el objeto puede contener valores nulos
+    b=null
+
+    val l = b!!.length
+
+    println(l)
+}
+```
+
