@@ -39,14 +39,39 @@ xor
 --------CARACTERES -----------
 
 var a: Char = 'a'
+
 a = '\t'
+
 a = '\uFF00'
 
 
 --------VARIABLES --------------
 
 Las variables **var** son aquellas que se pueden modificar son mutables.
-las variables **val** no se pueden modificar, son inmmutables. val es como tener una variable final en Java
+
+las variables **val** no se pueden modificar, son inmmutables. val es como tener una variable final en Java.
+
+--------STRINGS -----------------
+Imprime caracter por carácter
+
+`val str="Hola Mundo"
+for (c in str){
+    println(c)
+}`
+
+val str="Hola Mundo"
+print( str[3])
+
+--------STRINGS TEMPLATES ------------
+`val i = 10`
+`val s = "i = $i"`
+`val s2 ="abc"`
+`val str = "$s2.length is ${s2.length}"`
+
+`println(i)`
+`println(s)`
+`println(s2)`
+`println(str)`
 
 
  
