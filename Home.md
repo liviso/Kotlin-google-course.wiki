@@ -80,4 +80,7 @@ print( str[3])
 > `println(str)`
 
 
+`val str="Mundo"`
+
+`println("Hola ${if(str.length > 3) "Curso Kotlin" else str}")`
  
