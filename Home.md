@@ -80,7 +80,17 @@ print( str[3])
 > `println(str)`
 
 
+Otro Ejemplo: 
+
 `val str="Mundo"`
 
 `println("Hola ${if(str.length > 3) "Curso Kotlin" else str}")`
+
+
+--------ARRAYS -------
+
+var array: Array<Any>
+
+array = arrayOf(1,2,'a', 4.5, "Hola")
+
  
