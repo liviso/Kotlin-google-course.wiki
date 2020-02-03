@@ -105,12 +105,18 @@ Kotlin infiere sobre el tipo,
 
 ---- Métodos para usar en arrays -----------
 
-`var array = arrayOf(1,2,'a', 4.5, "Hola", null)
+`var array = arrayOf(1,2,'a', 4.5, "Hola", null)`
+`array.forEach { println(it) }`
+`array.reverse()`
+`array.forEachIndexed{i, valor -> println("Indice: $i y valor: $valor")}`
 
-array.forEach { println(it) }
-array.reverse()
-array.forEachIndexed{i, valor -> println("Indice: $i y valor: $valor")}
+Si queremos eliminar los valores nulos que están contenidos en el arreglo
 
-`
+`var array = arrayOf(1,2,'a', 4.5, "Hola", null)`
+
+`var arrayNotNull=array.filterNotNull()`
+
+`arrayNotNull.forEach{println(it)}`
+
 
  
