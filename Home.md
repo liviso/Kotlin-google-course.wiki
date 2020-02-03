@@ -1,4 +1,4 @@
-Tipos de datos Kotlin: Se manejan como objetos
+> Tipos de datos Kotlin: Se manejan como objetos
 * Double
 * Float (f)
 * Long (L)
@@ -63,15 +63,15 @@ val str="Hola Mundo"
 print( str[3])
 
 --------STRINGS TEMPLATES ------------
-`val i = 10`
-`val s = "i = $i"`
-`val s2 ="abc"`
-`val str = "$s2.length is ${s2.length}"`
+> `val i = 10`
+> `val s = "i = $i"`
+> `val s2 ="abc"`
+> `val str = "$s2.length is ${s2.length}"`
 
-`println(i)`
-`println(s)`
-`println(s2)`
-`println(str)`
+> `println(i)`
+> `println(s)`
+> `println(s2)`
+> `println(str)`
 
 
  
