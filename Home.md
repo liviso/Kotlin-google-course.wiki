@@ -133,4 +133,12 @@ Si queremos eliminar los valores nulos que están contenidos en el arreglo
 
 `arrayAscendente.forEach { println("$it, ") }`
 
+
+------ VARIABLES NULL -------------
+
+**Causas de NullPointerException**
+
+* Llamada explicita a throw NullPointerException()
+* Uso de operador !!.
+* Causado por un código externo de Java.
  
