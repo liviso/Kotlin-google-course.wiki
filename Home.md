@@ -64,13 +64,19 @@ print( str[3])
 
 --------STRINGS TEMPLATES ------------
 > `val i = 10`
+
 > `val s = "i = $i"`
+
 > `val s2 ="abc"`
+
 > `val str = "$s2.length is ${s2.length}"`
 
 > `println(i)`
+
 > `println(s)`
+
 > `println(s2)`
+
 > `println(str)`
 
 
