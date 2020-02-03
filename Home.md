@@ -89,8 +89,28 @@ Otro Ejemplo:
 
 --------ARRAYS -------
 
-var array: Array<Any>
+`var array: Array<Any>`
 
-array = arrayOf(1,2,'a', 4.5, "Hola")
+`array = arrayOf(1,2,'a', 4.5, "Hola")`
+
+No se pueden colocar valores null, al menos que se indique con el operador ?
+
+`var array: Array<Any?>`
+
+`array = arrayOf(1,2,'a', 4.5, "Hola", null)`
+
+Kotlin infiere sobre el tipo,
+
+`var array = arrayOf(1,2,'a', 4.5, "Hola", null)`
+
+---- Métodos para usar en arrays -----------
+
+`var array = arrayOf(1,2,'a', 4.5, "Hola", null)
+
+array.forEach { println(it) }
+array.reverse()
+array.forEachIndexed{i, valor -> println("Indice: $i y valor: $valor")}
+
+`
 
  
