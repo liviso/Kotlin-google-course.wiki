@@ -21,4 +21,27 @@ por ejemplo:
 `var b:Long`
 
 `b= a.toLong()`
+
+Para realizar operaciones matematicas se utilizan los métodos:
+plus(), minus(), times(), div()
+
+Para comparar dos valores a.compareTo(b)
+
+shl (operaciones con desplazamiento de signo a la izquierda)
+shr (operaciones con desplazamiento de signo a la derecha)
+ushr (operaciones con desplazamiento sin signo a la derecha)
+inv (invierte un número bit a bit)
+and
+or
+xor
+
+
+--------CARACTERES -----------
+var a: Char = 'a'
+a = '\t'
+a = '\uFF00'
+
+
+--------VARIABLES --------------
+
  
