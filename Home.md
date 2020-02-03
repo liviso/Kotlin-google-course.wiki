@@ -141,4 +141,18 @@ Si queremos eliminar los valores nulos que están contenidos en el arreglo
 * Llamada explicita a throw NullPointerException()
 * Uso de operador !!.
 * Causado por un código externo de Java.
+
+``` kotlin
+Manda error de compilación porque **a** no debe aceptar valores nulos.
+var a: String = "abc"
+a= null
+
+fun test(){
+    var b: String ?= "abc" //el objeto puede contener valores nulos
+    b=null
+    //val l = if(b != null) b.length else -1
+    val l = b?.length ?: -1  //Elvis operator
+    println(l)
+}
+```
  
