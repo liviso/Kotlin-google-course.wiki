@@ -121,5 +121,16 @@ Si queremos eliminar los valores nulos que están contenidos en el arreglo
 
 `arrayNotNull.forEach{println(it)}`
 
+**Una forma diferente de declarar arrays:**
+
+`val arrayZeros = Array(5, {0})`
+
+`var arrayAscendente = Array(5, {i -> i})`
+
+`arrayZeros.forEach { println("$it, ") }`
+
+`println()`
+
+`arrayAscendente.forEach { println("$it, ") }`
 
  
