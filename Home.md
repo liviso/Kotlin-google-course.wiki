@@ -37,11 +37,16 @@ xor
 
 
 --------CARACTERES -----------
+
 var a: Char = 'a'
 a = '\t'
 a = '\uFF00'
 
 
 --------VARIABLES --------------
+
+Las variables **var** son aquellas que se pueden modificar son mutables.
+las variables **val** no se pueden modificar, son inmmutables. val es como tener una variable final en Java
+
 
  
